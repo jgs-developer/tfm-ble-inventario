@@ -70,7 +70,7 @@ Las direcciones BLE rotan y no son un identificador estable, así que la identid
 ```bash
 python -m pytest api/test_api.py -v
 cd agente && python test_Prueba.py
-cd dashboard && python test_paginas.py    # con la API arrancada
+cd dashboard && python test_paginas.py    # con la API en funcionamiento
 ```
 
 ## Limitaciones y trabajo futuro
